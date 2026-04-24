@@ -1,73 +1,67 @@
-# React + TypeScript + Vite
+# MET — Belgium Weather
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A live weather web app for Belgium inspired by [meteo.be](https://www.meteo.be/). Built with the WAT framework (Workflows, Agents, Tools).
 
-Currently, two official plugins are available:
+**Live site:** https://app-sigma-rouge-67.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Current conditions** — temperature, humidity, wind, precipitation
+- **Hourly forecast** — 24h rolling strip from your current local time + temperature chart
+- **7-day forecast** — daily min/max, weather icon, rain sum
+- **Live radar map** — animated precipitation radar over Belgium (play/pause)
+- **Weather warnings** — MeteoAlarm Belgium alerts (green/yellow/orange/red)
+- **City search** — autocomplete for Belgian cities, auto-detects your location
+- **4 languages** — EN / FR / NL / DE
+- **Dark mode** — toggle in the navbar
+- **Responsive** — mobile-first with hamburger menu
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Tech Stack
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+| Layer | Choice |
+|---|---|
+| Frontend | React 19 + TypeScript |
+| Bundler | Vite 8 |
+| Styling | Tailwind CSS v4 |
+| Charts | Recharts |
+| Maps | Leaflet.js + RainViewer |
+| State | Zustand |
+| Routing | React Router v6 |
+| i18n | react-i18next |
+| Hosting | Vercel |
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+---
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## APIs (all free, no key required)
+
+| API | Purpose |
+|---|---|
+| [Open-Meteo](https://open-meteo.com/) | Hourly + daily forecast |
+| [RainViewer](https://www.rainviewer.com/api.html) | Animated radar tiles |
+| [MeteoAlarm](https://www.meteoalarm.org/) | Weather warnings |
+| [Nominatim](https://nominatim.openstreetmap.org/) | City search + geocoding |
+
+---
+
+## Local Development
+
+```bash
+cd app
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Dev server runs at `http://localhost:5173`
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+---
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Deploy
+
+```bash
+cd app
+vercel deploy --prod
 ```
