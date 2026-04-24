@@ -1,0 +1,17 @@
+# Environment
+.env
+
+# Temp files
+.tmp/
+
+# Node
+app/node_modules/
+app/dist/
+app/.vercel/
+
+# Python
+__pycache__/
+*.pyc
+
+# Misc
+.DS_Store

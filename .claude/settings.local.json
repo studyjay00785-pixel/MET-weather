@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python tools/test_open_meteo.py)",
+      "Bash(python tools/test_rainviewer.py)",
+      "Bash(python tools/test_nominatim.py)",
+      "Bash(python tools/test_meteoalarm.py)",
+      "Bash(npm run *)"
+    ]
+  }
+}

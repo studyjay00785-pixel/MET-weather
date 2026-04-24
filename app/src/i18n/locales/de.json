@@ -1,0 +1,23 @@
+{
+  "search_placeholder": "Stadt in Belgien suchen…",
+  "current_conditions": "Aktuelle Bedingungen",
+  "feels_like": "Gefühlt",
+  "humidity": "Luftfeuchtigkeit",
+  "wind": "Wind",
+  "precipitation": "Niederschlag",
+  "sunrise": "Sonnenaufgang",
+  "sunset": "Sonnenuntergang",
+  "hourly_forecast": "Stündliche Vorhersage",
+  "daily_forecast": "7-Tage-Vorhersage",
+  "warnings": "Wetterwarnungen",
+  "no_warnings": "Keine aktiven Wetterwarnungen",
+  "radar": "Radar",
+  "climate": "Klima",
+  "loading": "Laden…",
+  "error_fetch": "Wetterdaten konnten nicht geladen werden",
+  "temp_max": "Max",
+  "temp_min": "Min",
+  "rain_chance": "Regenwahrscheinlichkeit",
+  "nav_home": "Startseite",
+  "nav_forecast": "Vorhersage"
+}

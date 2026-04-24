@@ -1,0 +1,23 @@
+{
+  "search_placeholder": "Zoek een stad in België…",
+  "current_conditions": "Huidige omstandigheden",
+  "feels_like": "Voelt aan als",
+  "humidity": "Vochtigheid",
+  "wind": "Wind",
+  "precipitation": "Neerslag",
+  "sunrise": "Zonsopgang",
+  "sunset": "Zonsondergang",
+  "hourly_forecast": "Uurlijkse voorspelling",
+  "daily_forecast": "7-daagse voorspelling",
+  "warnings": "Weerwaarschuwingen",
+  "no_warnings": "Geen actieve weerwaarschuwingen",
+  "radar": "Radar",
+  "climate": "Klimaat",
+  "loading": "Laden…",
+  "error_fetch": "Weergegevens konden niet worden geladen",
+  "temp_max": "Max",
+  "temp_min": "Min",
+  "rain_chance": "Regenkans",
+  "nav_home": "Home",
+  "nav_forecast": "Voorspelling"
+}

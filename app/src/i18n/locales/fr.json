@@ -1,0 +1,23 @@
+{
+  "search_placeholder": "Rechercher une ville en Belgique…",
+  "current_conditions": "Conditions actuelles",
+  "feels_like": "Ressenti",
+  "humidity": "Humidité",
+  "wind": "Vent",
+  "precipitation": "Précipitations",
+  "sunrise": "Lever du soleil",
+  "sunset": "Coucher du soleil",
+  "hourly_forecast": "Prévisions horaires",
+  "daily_forecast": "Prévisions 7 jours",
+  "warnings": "Alertes météo",
+  "no_warnings": "Aucune alerte météo active",
+  "radar": "Radar",
+  "climate": "Climat",
+  "loading": "Chargement…",
+  "error_fetch": "Impossible de charger les données météo",
+  "temp_max": "Max",
+  "temp_min": "Min",
+  "rain_chance": "Risque de pluie",
+  "nav_home": "Accueil",
+  "nav_forecast": "Prévisions"
+}

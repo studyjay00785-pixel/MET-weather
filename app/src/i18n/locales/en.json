@@ -1,0 +1,23 @@
+{
+  "search_placeholder": "Search a city in Belgium…",
+  "current_conditions": "Current conditions",
+  "feels_like": "Feels like",
+  "humidity": "Humidity",
+  "wind": "Wind",
+  "precipitation": "Precipitation",
+  "sunrise": "Sunrise",
+  "sunset": "Sunset",
+  "hourly_forecast": "Hourly forecast",
+  "daily_forecast": "7-day forecast",
+  "warnings": "Weather warnings",
+  "no_warnings": "No active weather warnings",
+  "radar": "Radar",
+  "climate": "Climate",
+  "loading": "Loading…",
+  "error_fetch": "Could not load weather data",
+  "temp_max": "Max",
+  "temp_min": "Min",
+  "rain_chance": "Rain chance",
+  "nav_home": "Home",
+  "nav_forecast": "Forecast"
+}
